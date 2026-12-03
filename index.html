@@ -11,6 +11,7 @@
         <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/portfolio-patch.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
@@ -24,7 +25,7 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Internships</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
@@ -41,12 +42,16 @@
                     <div>
                         <a href="mailto:gaiturimark@gmail.com">gaiturimark@gmail.com</a>
                     </div>
-                    <p class="lead mb-5">I am currently a fifth year student under the Telecommunications and Information department in JKUAT. With a focus in designing and developing mobile application and microservices with Kotlin.</p>
+                    <p class="lead mb-5">My name is Mark Mwangi, a telecommunication and information engineer with a heavy 
+                        background in android engineering and development. I have clear and strong technical skills in 
+                        developing android based solutions, enterprise web services through various roles as a junior 
+                        android developer, and a technical engineer. I have practical experience in developing and 
+                        leading teams in building scalable, reliable, and maintainable applications. </p>
                     <div class="social-icons">
-                        <a class="social-icon" href="https://github.com/gaiturimark"><i class="fab fa-github"></i></a>
+                        <a class="social-icon" href="https://github.com/Gaituri"><i class="fab fa-github"></i></a>
                         <a class="social-icon" href="https://bitbucket.org/gaiturimark/"><i class="fab fa-bitbucket"></i></a>
                         <a class="social-icon" href="https://twitter.com/Gaituri1"><i class="fab fa-twitter"></i></a>
-                        <a class="social-icon" href="https://web.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                    <a class="social-icon" href="https://web.facebook.com/"><i class="fab fa-facebook-f"></i></a>
                     </div>
                 </div>
             </section>
@@ -68,19 +73,126 @@
                             <p>A KYC Product using kotlin compose and clean springboot backend. The application is used to onboard, verify and manage customers for businesses and organizations.</p>
                         </div>
                     </div>
-                    <div class="d-flex flex-column justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-o">Mambo Outdoors <a href="mambohardware.vercel.app">Website Application</a></h3>
-                            <div class="subheading mb-3">Overview</div>
-                            <p>A PHP front-controller router and JSON endpoints that read product data from MySQL through PDO prepared statements, with configuration that switches between local development and the Vercel deployment. On the front end, a JavaScript storefront renders products from the API and includes a debounced live-search modal, a product page with a quantity selector, and a slide-out cart drawer. Add-to-cart runs inside a database transaction and verifies the product exists before saving.</p>
+                    <article class="pf-card" id="mambo-hardware" data-title="Mambo Hardware">
+                        <div class="row">
+                            <div class="col-xl-7 mb-4 mb-xl-0">
+                                <div class="pf-browser">
+                                    <div class="pf-browser-bar"><span></span><span></span><span></span><em>mambohardware.vercel.app</em></div>
+                                    <button class="pf-hero" type="button" aria-label="Open screenshot gallery for Mambo Hardware">
+                                        <img src="assets/img/mambo-hardware/Screenshot (629).png" alt="Mambo Hardware: storefront home page" loading="lazy" />
+                                        <span class="pf-hint"><i class="fas fa-search-plus"></i> View screenshots</span>
+                                    </button>
+                                </div>
+                                <div class="pf-thumbs">
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 1: Mambo Hardware: storefront home page"><img src="assets/img/mambo-hardware/Screenshot (625).png" alt="Mambo Hardware: storefront home page" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 2: Mambo Hardware: live-search modal"><img src="assets/img/mambo-hardware/Screenshot (626).png" alt="Mambo Hardware: live-search modal" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 3: Mambo Hardware: product page with quantity selector"><img src="assets/img/mambo-hardware/Screenshot (627).png" alt="Mambo Hardware: product page with quantity selector" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 4: Mambo Hardware: slide-out cart drawer"><img src="assets/img/mambo-hardware/Screenshot (628).png" alt="Mambo Hardware: slide-out cart drawer" loading="lazy" /></button>
+                                </div>
+                            </div>
+                            <div class="col-xl-5">
+                                <div class="pf-eyebrow">Project</div>
+                                <h3 class="pf-title">Mambo Hardware</h3>
+                                <p>An online hardware store with a PHP and MySQL back end and a JavaScript storefront.</p>
+                                    <ul class="pf-points">
+                                        <li>PHP front-controller router and JSON endpoints that read product data from MySQL through PDO prepared statements, with configuration that switches between local development and the Vercel deployment.</li>
+                                        <li>JavaScript storefront that renders products from the API, with a debounced live-search modal, a product page with a quantity selector, and a slide-out cart drawer.</li>
+                                        <li>Add-to-cart runs inside a database transaction and verifies the product exists before saving.</li>
+                                    </ul>
+                                    <ul class="pf-tags"><li>PHP</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>JSON API</li><li>Vercel</li></ul>
+                                <div class="pf-links">
+                                    <a class="btn btn-primary btn-sm" href="https://mambohardware.vercel.app" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live site</a>
+                                    <a class="btn btn-outline-secondary btn-sm" href="https://github.com/GAITURI/hardware" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source code</a>
+                                </div>
+                            </div>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </section>
             <hr class="m-0" />
             <section class="resume-section" id="experience">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Internships</h2>
+                    <h2 class="mb-5">Experience</h2>
+                    <article class="pf-card" id="scipec-developer" data-title="Developer, SCIPEC SARL: corporate website">
+                            <!-- EDIT: confirm the bullets below match what you built, and add your start/end dates if you want them shown. -->
+                        <div class="row">
+                            <div class="col-xl-7 mb-4 mb-xl-0">
+                                <div class="pf-browser">
+                                    <div class="pf-browser-bar"><span></span><span></span><span></span><em>scipec.vercel.app</em></div>
+                                    <button class="pf-hero" type="button" aria-label="Open screenshot gallery for Developer, SCIPEC SARL: corporate website">
+                                        <img src="assets/img/scipec-website/01-home.png" alt="SCIPEC SARL website: home page" loading="lazy" />
+                                        <span class="pf-hint"><i class="fas fa-search-plus"></i> View screenshots</span>
+                                    </button>
+                                </div>
+                                <div class="pf-thumbs">
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 1: SCIPEC SARL website: home page"><img src="assets/img/scipec-website/01-home.png" alt="SCIPEC SARL website: home page" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 2: SCIPEC SARL website: content sections"><img src="assets/img/scipec-website/02-sections.png" alt="SCIPEC SARL website: content sections" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 3: SCIPEC SARL website: mobile view"><img src="assets/img/scipec-website/03-mobile.png" alt="SCIPEC SARL website: mobile view" loading="lazy" /></button>
+                                </div>
+                            </div>
+                            <div class="col-xl-5">
+                                <div class="pf-eyebrow">Role</div>
+                                <h3 class="pf-title">Developer</h3>
+                                    <div class="pf-org">SCIPEC SARL &middot; Democratic Republic of the Congo</div>
+                                <p>Built the corporate website for SCIPEC SARL (Soci&eacute;t&eacute; de Culture Industrielle, P&ecirc;che et Elevage au Congo), an agricultural and industrial company.</p>
+                                    <ul class="pf-points">
+                                        <li>English and French content with auto-translation and a language switcher.</li>
+                                        <li>Read-aloud (Listen) controls alongside the language switcher.</li>
+                                        <li>Deployed on Vercel with a Supabase back end.</li>
+                                    </ul>
+                                    <ul class="pf-tags"><li>Tailwind CSS</li><li>Supabase</li><li>Vercel</li></ul>
+                                <div class="pf-links">
+                                    <a class="btn btn-primary btn-sm" href="https://scipec.vercel.app" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live site</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="pf-card" id="scipec-web-erp" data-title="Web &amp; ERP Services Developer, SCIPEC SARL">
+                            <!-- EDIT: add 2-4 bullets (modules built, users, tools), a <ul class="pf-tags"> of technologies, and a Live site button if the ERP can be shown publicly. Replace the captions (alt text) with what each screenshot shows. -->
+                        <div class="row">
+                            <div class="col-xl-7 mb-4 mb-xl-0">
+                                <div class="pf-browser">
+                                    <div class="pf-browser-bar"><span></span><span></span><span></span><em>SCIPEC SARL &middot; ERP</em></div>
+                                    <button class="pf-hero" type="button" aria-label="Open screenshot gallery for Web &amp; ERP Services Developer, SCIPEC SARL">
+                                        <img src="assets/img/scipec-erp/Screenshot (903).png" alt="SCIPEC SARL ERP: screenshot 1" loading="lazy" />
+                                        <span class="pf-hint"><i class="fas fa-search-plus"></i> View screenshots</span>
+                                    </button>
+                                </div>
+                                <div class="pf-thumbs">
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 1: SCIPEC SARL ERP: screenshot 1"><img src="assets/img/scipec-erp/Screenshot (904).png" alt="SCIPEC SARL ERP: screenshot 1" loading="lazy" /></button>
+                                        <button class="pf-thumb" type="button" aria-label="Show screenshot 2: SCIPEC SARL ERP: screenshot 2"><img src="assets/img/scipec-erp/Screenshot (905).png" alt="SCIPEC SARL ERP: screenshot 2" loading="lazy" /></button>
+                                </div>
+                            </div>
+                            <div class="col-xl-5">
+                                <div class="pf-eyebrow">Role</div>
+                                <h3 class="pf-title">Web &amp; ERP Services Developer</h3>
+                                    <div class="pf-org">SCIPEC SARL &middot; Democratic Republic of the Congo</div>
+                                <p>Designed and developed web-based 
+                                    business management solutions for 
+                                    agricultural operations and production 
+                                    reporting. 
+                                    Built RESTFUL APIs and backend 
+                                    services using Python, Fast API. 
+                                    Integrated enterprise services and 
+                                    authentication workflows through 
+                                    Zoho OAuth. 
+                                    Developed automated operation 
+                                    workflows for data collection, 
+                                    production tracking, reporting, and 
+                                    approval management. 
+                                    Implemented data processing and 
+                                    reporting solutions using Pandas and 
+                                    OpenPyXL. 
+                                    Managed application deployment, API 
+                                    configuration, and system 
+                                    troubleshooting across Vercel and 
+                                    Render.</p>
+                                <div class="pf-links">
+
+                                </div>
+                            </div>
+                        </div>
+                    </article>
                     <div class="d-flex flex-column justify-content-between mb-5">
                         <div class="flex-grow-1">
                             <h3 class="mb-0">Solar Engineer <a href="#">Safer Power Limited</a></h3>
@@ -93,7 +205,17 @@
                         <div class="flex-grow-1">
                             <h3 class="mb-0">Software Android Developer at <a href="#">McarFix</a></h3>
                             <div class="subheading mb-3">Overview</div>
-                            <p>At mCarFix, I developed kotlin based solutions for the mCarFix mobile application, with a focus on improving UI/UX by applying various android concepts.</p>
+                            <p> Implemented shift to Kotlin 
+                                Multiplatform. 
+                                Implemented MVVM and Clean 
+                                Architecture Principles. 
+                                Developed KYC and onboarding 
+                                Features 
+                                Integrated Firebase SMS OTP 
+                                authentication. 
+                                Implemented asynchronous data 
+                                handling, debugging and application 
+                                testing.</p>
                             <a href="https://www.mcarfix.com/" target="_blank">mCarFix</a>
                         </div>
                     </div>
@@ -186,6 +308,26 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+        <div class="modal fade pf-lightbox" id="pfLightbox" tabindex="-1" role="dialog" aria-labelledby="pfLightboxTitle" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="pfLightboxTitle">Screenshots</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    </div>
+                    <div class="modal-body">
+                        <img id="pfLightboxImg" src="" alt="" />
+                        <button type="button" class="pf-nav pf-prev" aria-label="Previous screenshot">&lsaquo;</button>
+                        <button type="button" class="pf-nav pf-next" aria-label="Next screenshot">&rsaquo;</button>
+                    </div>
+                    <div class="modal-footer">
+                        <span id="pfLightboxCaption"></span>
+                        <span id="pfLightboxCount"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
         <script src="js/scripts.js"></script>
+        <script src="js/portfolio-patch.js"></script>
     </body>
 </html>
