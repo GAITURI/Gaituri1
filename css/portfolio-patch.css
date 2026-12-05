@@ -29,6 +29,31 @@
 .pf-title a { font-size: 0.6em; }
 .pf-org { font-weight: 800; color: #495057; margin-bottom: 1rem; }
 
+/* eMobilis Android project screenshot slots */
+.emobilis-project { margin: 1.5rem 0 2rem; }
+.emobilis-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.emobilis-shot h5 { font-size: 1rem; margin-bottom: 0.5rem; }
+.emobilis-shot-placeholder {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1rem;
+  border: 1px dashed #adb5bd;
+  border-radius: 0.5rem;
+  background: #f8f9fa;
+  color: #6c757d;
+  text-align: center;
+}
+.emobilis-shot-placeholder i { font-size: 2rem; color: #FF6347; }
+
 /* ---- browser-style frame around the large screenshot ---- */
 .pf-browser {
   border: 1px solid #dee2e6;
