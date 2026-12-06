@@ -21,7 +21,7 @@
 
     function startDismissTimer() {
         window.clearTimeout(timer);
-        timer = window.setTimeout(dismissNotice, 9000);
+        timer = window.setTimeout(dismissNotice, 11000);
     }
 
     notice.querySelector(".image-notice-close").addEventListener("click", dismissNotice);
